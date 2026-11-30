@@ -4,6 +4,8 @@
 * **Harekrushna Mohanty** (SIC: `24BCSF37`, Roll No.: `6`)
 * **Soumyabrata Sahoo** (SIC: `24BCSF43`, Roll No.: `28`)
 
+> **Note on Dataset Preview:** GitHub only renders in-browser table previews for CSV files under 512 KB. Because `phiusiil_dataset_sample.csv` contains 15,000 rows (~3.5 MB), please click **Code → Download ZIP** to inspect or run the full dataset.
+
 ---
 
 ## Project Overview
